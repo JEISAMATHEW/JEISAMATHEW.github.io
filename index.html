@@ -244,6 +244,11 @@ header.hero .wrap{position:relative;z-index:2;}
   color:var(--amber);font-weight:600;letter-spacing:.01em;margin-bottom:20px;
 }
 .card-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;}
+/* Module 4 grid currently has 3 cards (Project-10, 11, 12) and should
+   stay 3-across on desktop, same as every other module's card-grid.
+   This rule just re-states that explicitly so it's easy to find and
+   change if a 4th project ever gets added here. */
+.module4-grid{grid-template-columns:1fr 1fr 1fr;}
 .card{padding:4px;transition:box-shadow .25s ease,transform .25s ease;}
 .card:hover{box-shadow:0 0 22px rgba(99,102,241,0.35);transform:translateY(-3px);}
 .card-thumb{
@@ -577,9 +582,20 @@ footer{padding:30px 0 50px;color:var(--ink-soft);font-size:.85rem;}
       </div>
     </div>
 
+    <!-- ============================================================
+         MODULE 4 · PYTHON FOR DATA ANALYSIS
+         This grid uses the "module4-grid" class (defined in the style
+         block above, near the other card-grid rules) so it keeps its
+         own 3-column layout. To add a Project-13 later: copy one whole
+         PROJECT block below, from its opening card div to its matching
+         closing div, and paste it right before the end-of-grid comment
+         near the bottom of this block.
+         ============================================================ -->
     <div class="module-label" style="margin-top:36px;">Module 4 · Python for Data Analysis</div>
 
-    <div class="card-grid">
+    <div class="card-grid module4-grid">
+
+      <!-- PROJECT 10: SUPERSTORE SALES DATA ANALYSIS -->
       <div class="card">
         <a class="card-thumb"
            href="https://github.com/JEISAMATHEW/Superstore_Sales_Analysis"
@@ -630,9 +646,39 @@ footer{padding:30px 0 50px;color:var(--ink-soft);font-size:.85rem;}
              rel="noopener noreferrer">View on GitHub →</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+      <!-- END PROJECT 11 -->
+
+      <!-- PROJECT 12: STUDENT DROPOUT RISK ANALYSIS -->
+      <div class="card">
+        <a class="card-thumb"
+           href="https://github.com/JEISAMATHEW/Education_Student_Performance_Dashboard"
+           target="_blank"
+           rel="noopener noreferrer">
+          <img
+            src="https://raw.githubusercontent.com/JEISAMATHEW/Education_Student_Performance_Dashboard/main/student_performance_dashboard.png"
+            alt="Student Dropout Risk Analysis and Performance Dashboard">
+        </a>
+        <h3>Project-12 . Student Dropout Risk Analysis & Performance Dashboard</h3>
+        <p>
+          Analysed dropout risk for 4,424 higher-education students using
+          Python (Pandas, NumPy, Matplotlib, Seaborn). Applied a rule-based
+          High/Medium/Low risk classification built on first-semester grades,
+          subjects passed and fee status, then combined five charts into a
+          single dashboard with KPI gauges, course-level dropout rates, risk
+          composition by outcome and a correlation heatmap, ending with
+          written insights and recommendations.
+        </p>
+        <div class="stack">
+          <a href="https://github.com/JEISAMATHEW/Education_Student_Performance_Dashboard"
+             target="_blank"
+             rel="noopener noreferrer">View on GitHub →</a>
+        </div>
+      </div>
+      <!-- END PROJECT 12 -->
+
+    </div> <!-- END of module4-grid card-grid: add new Module 4 project cards ABOVE this line -->
+  </div> <!-- END .wrap -->
+</section> <!-- END #projects (Data Analytics Projects) -->
 
 <section id="internship-projects">
   <div class="wrap">
